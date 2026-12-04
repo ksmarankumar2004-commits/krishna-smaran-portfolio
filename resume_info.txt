@@ -1,0 +1,77 @@
+Name : Krishna Smaran Kumar
+Qualifications : BCA- BBHC 
+		 MCA- PES university
+
+Relevant course works:
+Java application development
+Web application frameworks
+Devops 
+Cloud architecture
+FDE
+
+Tech skills:
+Java , Python , Next.js , 
+VScode , GitHub 
+MySQL , Postgre
+
+Projects:
+
+PII-Guard — Hybrid AI Framework for PII Detection and Automated De-identification
+
+- Developed a hybrid PII detection framework combining regex-based rules, spaCy NER, and Gemma 3 4B for identifying sensitive information in text and HTTP traffic.
+- Implemented automated token-based de-identification and independent verification to identify residual PII.
+- Built FastAPI endpoints for traffic analysis, file uploads, audit reporting, and large-file processing.
+- Developed a Next.js and React frontend for monitoring detection results, processing progress, and job status.
+- Implemented concurrent large-file processing, cancellation handling, and SQLite-based job tracking.
+
+ScholarHub – Scholarship Management System
+
+Project Type: Web Application
+
+- Developed a web-based scholarship management system designed to simplify scholarship discovery and application management.
+- Designed separate student and administrator login workflows with credential validation and security considerations, including CSRF protection.
+- Designed student and admin dashboard modules to support role-based system interactions.
+- Modelled the database using entities such as Users, Scholarships, Applications, and Admin.
+- Prepared system design documentation, including Data Flow Diagrams (DFDs), Entity Relationship Diagrams (ERDs), and functional test cases.
+- Documented system limitations, future enhancements, and project scope.
+
+Smart Travel Planner Chat
+
+Technologies: HTML, CSS, JavaScript, Dijkstra’s Shortest Path Algorithm
+
+Developed an interactive travel planning application designed to help users explore travel routes across districts in Karnataka.
+
+Key Features:
+
+Implemented district selection covering regions across the Bengaluru and Mysuru divisions of Karnataka.
+
+Designed a road-network representation connecting selected districts.
+
+Applied Dijkstra’s Shortest Path Algorithm to calculate the shortest available route between selected locations.
+
+Research :
+Research Work – PII-Guard (Hybrid AI Framework for PII Leakage Detection)
+- Researched Personally Identifiable Information (PII) detection techniques, including regex-based pattern matching, NLP-based Named Entity Recognition (NER), and LLM-based contextual detection.
+- Studied tools and technologies such as spaCy, Microsoft Presidio, and Gemma 3 for identifying sensitive information in text and API traffic.
+- Explored hybrid detection strategies, confidence scoring, entity merging, and automated de-identification techniques such as masking and tokenization.
+- Researched PII leakage risks, independent verification methods, audit logging, and large-scale data processing to improve privacy protection and detection reliability.
+
+Languages :
+English 
+Japanese (Learning)
+Kannada
+Hindi
+Tamil(learning)
+
+Hobbies/Talents:
+Singing/rapping , Dancing , Sketching , Impressions, Voice Acting , Sports/e-sports , reading book/webBooks
+
+Achievements :
+Secured 1st place in "Stress Interview" in "Tech Manthan 3.0" 2024-25(BCA)
+Secured 2nd place as "Insurance Advisor" in "Finance Bazaar" 2024-25(BCA)
+Secured 1st place as "Top-prompt creator" in Google Gemini's Pitch Night Edition 
+Participated in Decipher-X a 24-hour National Hackathon in St.Francis College in collaboration with Techburn.
+
+Clubs:
+Part of the AWS Campus club in PESU.
+Part of the cultural club "Kalaangana" in PESU.
