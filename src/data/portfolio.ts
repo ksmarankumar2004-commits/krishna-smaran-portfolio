@@ -3,6 +3,7 @@ export interface LinkConfig {
   url: string | null;
   placeholderNote: string;
   displayValue?: string;
+  downloadFilename?: string;
 }
 
 export interface ProjectCaseStudy {
@@ -102,8 +103,9 @@ export const PORTFOLIO_DATA = {
     } satisfies LinkConfig,
     resume: {
       label: "Resume",
-      url: null,
-      placeholderNote: "Resume PDF link pending",
+      url: "/krishna-smaran-kumar-resume.pdf",
+      downloadFilename: "Krishna_Smaran_Kumar_Resume.pdf",
+      placeholderNote: "Download updated CV (PDF).",
     } satisfies LinkConfig,
   },
 

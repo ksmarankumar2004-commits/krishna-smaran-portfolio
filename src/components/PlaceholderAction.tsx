@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, Clock } from "lucide-react";
+import { ArrowUpRight, Clock, Download } from "lucide-react";
 import type { LinkConfig } from "@/data/portfolio";
 
 interface PlaceholderActionProps {
@@ -33,16 +33,22 @@ export function PlaceholderAction({
 
   if (config.url) {
     const isExternal = config.url.startsWith("http");
+    const isDownload = Boolean(config.downloadFilename);
     return (
       <a
         href={config.url}
         target={isExternal ? "_blank" : undefined}
         rel={isExternal ? "noopener noreferrer" : undefined}
+        download={config.downloadFilename}
         className={`${baseStyles} ${className}`}
       >
         {icon}
         <span>{config.label}</span>
-        <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+        {isDownload ? (
+          <Download className="w-3.5 h-3.5" aria-hidden="true" />
+        ) : (
+          <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+        )}
       </a>
     );
   }

@@ -248,7 +248,13 @@ export function Contact() {
                     <FileText className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Curriculum Vitae</span>
                   </div>
-                  <p className="text-sm text-[#92918C]">
+                  <p
+                    className={`text-sm ${
+                      PORTFOLIO_DATA.links.resume.url
+                        ? "text-[#F4F1EA]"
+                        : "text-[#92918C]"
+                    }`}
+                  >
                     {PORTFOLIO_DATA.links.resume.placeholderNote}
                   </p>
                 </div>

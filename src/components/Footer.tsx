@@ -64,6 +64,15 @@ export function Footer() {
           <a href="#research" className="hover:text-[#F4F1EA] transition-colors">
             Research
           </a>
+          {PORTFOLIO_DATA.links.resume.url && (
+            <a
+              href={PORTFOLIO_DATA.links.resume.url}
+              download={PORTFOLIO_DATA.links.resume.downloadFilename}
+              className="hover:text-[#EF654A] transition-colors"
+            >
+              Resume
+            </a>
+          )}
           <span className="text-white/30">
             © 2026 {PORTFOLIO_DATA.identity.shortName}
           </span>
